@@ -1,6 +1,7 @@
 # Activiadadprograweb2
 
-![Uploading 22.png…]()
+<img width="1062" height="766" alt="22" src="https://github.com/user-attachments/assets/416bfde8-c4f5-4799-afa7-4c9442a367dc" />
+
 
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.0.4.
